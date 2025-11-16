@@ -1,10 +1,10 @@
-**Generador de Letras con Markov (Python)
+**Generador de Letras con Markov (Python)**
 
 Con este proyecto es posible entrenar modelos de cadenas de Markov usando letras de canciones y luego generar nuevas letras al estilo del artista elegido.
 He considerado 4 bandas: Panda, Enjambre, Allison y Airbag.
 (Las letras NO están incluidas por derechos de autor.)
 
-Características
+**Características**
 
 ✔ Entrenamiento automático de modelos por artista
 ✔ Generación de letras estilo cada banda
@@ -13,7 +13,7 @@ Características
 ✔ Estructura modular y fácil de extender
 ✔ Compatible con Python 3.10+
 
-Instalación
+**Instalación**
 1. Clona el repositorio
 git clone https://github.com/tu-usuario/DEEP_GENERA_LETRA.git
 cd DEEP_GENERA_LETRA
@@ -21,7 +21,7 @@ cd DEEP_GENERA_LETRA
 2. Instala dependencias
 pip install -r requirements.txt
 
-Cómo agregar letras
+**Cómo agregar letras**
 
 Por temas legales no se incluyen letras reales en este repositorio.
 Tú debes crear tus carpetas así:
@@ -41,7 +41,7 @@ Y colocar dentro archivos .txt como:
 
 No importa el nombre, solo que tenga extensión .txt.
 
-Entrenar los modelos
+**Entrenar los modelos**
 
 Ejecuta:
 
@@ -66,7 +66,7 @@ Ejemplo de salida:
 Procesando panda...
 Modelo guardado: models/panda_markov_model.json
 
-Generar nuevas letras
+**Generar nuevas letras**
 
 Ejecuta:
 
@@ -83,7 +83,7 @@ Se guardará automáticamente en:
 
 output/<banda>_<fecha>.txt
 
-Scraper de letras (opcional)
+**Scraper de letras (opcional)**
 
 Este proyecto incluye scripts como:
 
@@ -98,7 +98,7 @@ Las letras descargadas se guardarán en:
 
 data/raw/<banda>/
 
-⚠️ Advertencia legal
+**Advertencia legal**
 
 Este proyecto debe usarse solo con fines educativos y personales.
 El autor NO incluye letras protegidas en este repositorio.**
